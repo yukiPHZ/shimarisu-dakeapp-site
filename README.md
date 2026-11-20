@@ -33,6 +33,12 @@ SHIMARISU brand site for the DAKE ecosystem.
 - Build output directory: `public`
 - Production domain: `https://shimarisu.dakeapp.com`
 
+This is a static site: there is no package install or build step. A push to `main` is cloned by
+Cloudflare Pages and the checked-in `public` directory is deployed as-is. When a Git deployment
+fails, distinguish `clone_repo` failures from build failures before changing repository or Pages
+settings. A provider-side Git/TLS clone failure has no repository build fix; retry through the Git
+integration after connectivity recovers, then confirm that the deployment source is the new commit.
+
 ## Current Product State
 
 - 「しまりすくん 実務判断Pack」は販売中。
