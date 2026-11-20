@@ -16,6 +16,9 @@
     <link rel="canonical" href="https://shimarisu.dakeapp.com/">
     <link rel="icon" href="/assets/shimarisu_icon.png">
     <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="https://dakeapp.com/assets/dake-network.css">
+    <script src="https://dakeapp.com/assets/dake-network.generated.js" defer></script>
+    <script src="https://dakeapp.com/assets/dake-network.js" defer></script>
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -35,15 +38,16 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="しまりすくん トップへ">
+      <a class="brand" href="/" aria-label="しまりすくん トップへ">
         <img src="/assets/shimarisu_icon.png" alt="" width="40" height="40">
         <span>しまりすくん</span>
       </a>
-      <nav class="site-nav" aria-label="関連リンク">
+      <nav class="site-nav" aria-label="サイト内">
+        <a href="/#concept-title">考え方</a>
+        <a href="/#flow-title">使い方</a>
+        <a href="/#practical-title">できること</a>
+        <a href="/about/">このサイトについて</a>
         <a href="https://github.com/yukiPHZ/shimarisu-pack-release/releases/download/SHIMARISU_Pack_v1.0.0/SHIMARISU_Pack.zip">ダウンロード</a>
-        <a href="https://peakheadz.booth.pm/items/8449321" target="_blank" rel="noreferrer">BOOTH</a>
-        <a href="/about/">About</a>
-        <a href="https://dakeapp.com/" target="_blank" rel="noreferrer">DAKE</a>
       </nav>
     </header>
 
@@ -61,7 +65,7 @@
           <div class="hero-actions" aria-label="主要リンク">
             <a class="button primary" href="https://github.com/yukiPHZ/shimarisu-pack-release/releases/download/SHIMARISU_Pack_v1.0.0/SHIMARISU_Pack.zip">しまりすくんPackをダウンロード</a>
             <a class="button secondary" href="https://peakheadz.booth.pm/items/8449321" target="_blank" rel="noreferrer">BOOTHで購入・応援する</a>
-            <a class="button secondary" href="https://dakeapp.com/" target="_blank" rel="noreferrer">DAKEを見る</a>
+            <a class="button secondary" href="https://dakeapp.com/">DAKEを見る</a>
           </div>
           <p class="download-note">ZIPを解凍して、ShimarisuKun.exe を起動してください。気に入っていただけたら、BOOTHから購入・応援できます。</p>
         </div>
@@ -161,11 +165,8 @@
     </main>
 
     <footer class="site-footer">
-      <nav aria-label="フッターリンク">
-        <a href="https://dakeapp.com/" target="_blank" rel="noreferrer">dakeapp.com</a>
-        <a href="https://github.com/yukiPHZ/shimarisu-pack-release/releases/tag/SHIMARISU_Pack_v1.0.0" target="_blank" rel="noreferrer">GitHub（配布元）</a>
-        <a href="https://peakheadz.booth.pm/items/8449321" target="_blank" rel="noreferrer">BOOTH</a>
-        <a href="/about/">このサイトについて</a>
+      <nav class="dake-network" data-dake-network aria-label="DAKE関連サイト">
+        <a href="https://dakeapp.com/network/">すべてのDAKE</a>
       </nav>
       <p>by PEAKHEADZ</p>
     </footer>

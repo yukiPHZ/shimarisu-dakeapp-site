@@ -13,9 +13,18 @@ SHIMARISU brand site for the DAKE ecosystem.
 ## Site Role
 
 - Keep the SHIMARISU positioning quiet and clear.
+- Treat SHIMARISU as DAKE's SPECIAL / flagship that extends the idea from task processing to practical judgment.
 - Avoid turning the site into a DAKE app list.
 - Avoid AI chatbot framing.
 - Do not mix in unrelated real-estate site content.
+
+## Navigation
+
+- The logo returns to `/`.
+- The local header uses the existing routes and anchors: `考え方` (`/#concept-title`), `使い方` (`/#flow-title`), `できること` (`/#practical-title`), `このサイトについて` (`/about/`), and the canonical download URL.
+- BOOTH remains a purchase/support link in the page body and is not a primary header item.
+- DAKE ecosystem links open in the same tab; external GitHub and BOOTH links may open in a new tab.
+- Public pages use the shared DAKE global footer, where SHIMARISU is shown separately as `SPECIAL`.
 
 ## Cloudflare Pages
 
