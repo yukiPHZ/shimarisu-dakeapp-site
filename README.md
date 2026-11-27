@@ -21,9 +21,9 @@ SHIMARISU brand site for the DAKE ecosystem.
 ## Navigation
 
 - The logo returns to `/`.
-- The local header uses the existing routes and anchors: `考え方` (`/#concept-title`), `使い方` (`/#flow-title`), `できること` (`/#practical-title`), `このサイトについて` (`/about/`), and the canonical download URL.
-- BOOTH remains a purchase/support link in the page body and is not a primary header item.
-- DAKE ecosystem links open in the same tab; external GitHub and BOOTH links may open in a new tab.
+- The local header uses the existing routes and anchors: `考え方` (`/#concept-title`), `使い方` (`/#flow-title`), `できること` (`/#practical-title`), `このサイトについて` (`/about/`), and the DAKE Store purchase link (`https://store.dakeapp.com/product/?id=SHIMARISU_Pack`).
+- BOOTH remains an independent parallel sales channel and is not a primary header item.
+- DAKE ecosystem links open in the same tab; external Store / BOOTH links may open in a new tab.
 - Public pages use the shared DAKE global footer, where SHIMARISU is shown separately as `SPECIAL`.
 
 ## Cloudflare Pages
@@ -41,17 +41,16 @@ integration after connectivity recovers, then confirm that the deployment source
 
 ## Current Product State
 
-- 「しまりすくん 実務判断Pack」は販売中。
-- このサイトをSHIMARISUの正規商品・ブランドページとする。
-- 無料/共有用PackダウンロードとBOOTHの正式購入・応援導線を同じページから案内する。
+- 「しまりすくん 実務判断Pack」は有料商品として販売中（DAKE Store：Stripe Payment Link → Cloudflare R2 `desktop/SHIMARISU_Pack/current.zip` 自動配信 ＋ BOOTH 並行販売）。
+- このサイトをSHIMARISUの正規商品・ブランドページとし、主な購入導線は DAKE Store（`https://store.dakeapp.com/product/?id=SHIMARISU_Pack`）へ案内する。
+- 無料の公開配布枠は `DakePDF結合` のみとし、`shimarisu-pack-release` の GitHub Release には公開 ZIP アセットを置かずタグ・履歴テキストのみ保持する。
 - 将来の「不動産売買・契約決済実務パック」は別商品ラインで、現時点では未実装・未販売。
 
-## BOOTH
+## BOOTH（並行販売）
 
 - BOOTH URL: `https://peakheadz.booth.pm/items/8449321`
 - Source: `C:\Users\yukiz\devlop\SHIMARISU\booth_ready\booth_product.txt`
-- Use wording around "BOOTHで購入・応援する".
-- Keep this as a quiet support / purchase link, not a sales LP.
+- DAKE Store と並行して継続販売する独立チャネルとして扱う（`booth_ready/` 生成を維持）。
 
 
 ## DAKE_WEB_META
