@@ -22,8 +22,8 @@ SHIMARISU brand site for the DAKE ecosystem.
 
 - The logo returns to `/`.
 - The local header uses the existing routes and anchors: `考え方` (`/#concept-title`), `使い方` (`/#flow-title`), `できること` (`/#practical-title`), `このサイトについて` (`/about/`), and the DAKE Store purchase link (`https://store.dakeapp.com/product/?id=SHIMARISU_Pack`).
-- BOOTH remains an independent parallel sales channel and is not a primary header item.
-- DAKE ecosystem links open in the same tab; external Store / BOOTH links may open in a new tab.
+- Paid sales are consolidated exclusively on DAKE Store (`store.dakeapp.com`); BOOTH links are not placed on this site.
+- DAKE ecosystem links open in the same tab; external Store links may open in a new tab.
 - Public pages use the shared DAKE global footer, where SHIMARISU is shown separately as `SPECIAL`.
 
 ## Cloudflare Pages
@@ -41,16 +41,11 @@ integration after connectivity recovers, then confirm that the deployment source
 
 ## Current Product State
 
-- 「しまりすくん 実務判断Pack」は有料商品として販売中（DAKE Store：Stripe Payment Link → Cloudflare R2 `desktop/SHIMARISU_Pack/current.zip` 自動配信 ＋ BOOTH 並行販売）。
-- このサイトをSHIMARISUの正規商品・ブランドページとし、主な購入導線は DAKE Store（`https://store.dakeapp.com/product/?id=SHIMARISU_Pack`）へ案内する。
+- 「しまりすくん 実務判断Pack」は有料商品（3,000円）として **DAKE Store 一本化** で販売中（Stripe Payment Link → Cloudflare R2 `desktop/SHIMARISU_Pack/current.zip` 自動配信）。
+- このサイトをSHIMARISUの正規商品・ブランドページとし、購入導線は DAKE Store（`https://store.dakeapp.com/product/?id=SHIMARISU_Pack`）へ統一する。
 - 無料の公開配布枠は `DakePDF結合` のみとし、`shimarisu-pack-release` の GitHub Release には公開 ZIP アセットを置かずタグ・履歴テキストのみ保持する。
+- 公式サポート窓口は `contact@peakheadz.com`。
 - 将来の「不動産売買・契約決済実務パック」は別商品ラインで、現時点では未実装・未販売。
-
-## BOOTH（並行販売）
-
-- BOOTH URL: `https://peakheadz.booth.pm/items/8449321`
-- Source: `C:\Users\yukiz\devlop\SHIMARISU\booth_ready\booth_product.txt`
-- DAKE Store と並行して継続販売する独立チャネルとして扱う（`booth_ready/` 生成を維持）。
 
 
 ## DAKE_WEB_META
