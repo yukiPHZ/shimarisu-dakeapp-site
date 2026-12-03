@@ -206,12 +206,15 @@ h2 {
 }
 
 .mini-steps img {
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1 / 1;
   width: 100%;
-  object-fit: cover;
+  object-fit: contain;
+  padding: 8px;
   border: 1px solid var(--line);
   border-radius: 8px;
-  background: var(--paper);
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.56), rgba(255, 255, 255, 0.72)),
+    url("/assets/v2_treehouse_bg.jpg") center / cover no-repeat;
 }
 
 .section {
