@@ -41,8 +41,8 @@ integration after connectivity recovers, then confirm that the deployment source
 
 ## Current Product State
 
-- 「しまりすくん 実務判断Pack」は有料商品（3,000円）として **DAKE Store 一本化** で販売中（Stripe Payment Link → Cloudflare R2 `desktop/SHIMARISU_Pack/current.zip` 自動配信）。
-- このサイトをSHIMARISUの正規商品・ブランドページとし、購入導線は DAKE Store（`https://store.dakeapp.com/product/?id=SHIMARISU_Pack`）へ統一する。
+- 「しまりすくん v2.0」は有料商品（7,980円・税込）として **DAKE Store 一本化** で販売中（Stripe Payment Link → Cloudflare R2 `desktop/SHIMARISU_v2/ShimarisuKun_Setup.exe` 自動配信）。旧版 v1.0（`SHIMARISU_Pack` / 3,000円）は新規販売終了。
+- このサイトをSHIMARISUの正規商品・ブランドページとし、購入導線は DAKE Store（`https://store.dakeapp.com/product/?id=SHIMARISU_v2`）へ統一する。
 - 無料の公開配布枠は `DakePDF結合` のみとし、`shimarisu-pack-release` の GitHub Release には公開 ZIP アセットを置かずタグ・履歴テキストのみ保持する。
 - 公式サポート窓口は `contact@peakheadz.com`。
 - 将来の「不動産売買・契約決済実務パック」は別商品ラインで、現時点では未実装・未販売。
