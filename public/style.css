@@ -239,73 +239,106 @@ h2 {
   max-width: 680px;
 }
 
-.flow-list,
-.sense-list,
-.action-list {
+.flow-steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.flow-list {
-  display: grid;
-  grid-template-columns: repeat(6, minmax(92px, 1fr));
-  gap: 12px;
-  align-items: stretch;
-}
-
-.flow-list li {
-  position: relative;
-  min-height: 74px;
-  display: grid;
-  place-items: center;
+.flow-steps li {
   border: 1px solid var(--line);
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.72);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.84);
+  padding: 20px;
+}
+
+.step-num {
+  display: inline-block;
+  margin-bottom: 8px;
+  color: var(--accent);
+  font-size: 0.78rem;
   font-weight: 700;
-  text-align: center;
+  letter-spacing: 0.04em;
 }
 
-.flow-list li:not(:last-child)::after {
-  content: "";
-  position: absolute;
-  right: -11px;
-  top: 50%;
-  width: 10px;
-  height: 1px;
-  background: var(--line);
+.flow-steps h3 {
+  margin: 0 0 8px;
+  font-size: 1.04rem;
+  line-height: 1.45;
 }
 
-.sense-list {
+.flow-steps p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
+.pillars-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 22px;
+}
+
+.pillar-card {
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.86);
+  padding: 20px;
+}
+
+.pillar-tag {
+  display: inline-block;
+  margin-bottom: 6px;
+  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.pillar-card h3 {
+  margin: 0 0 12px;
+  font-size: 1.06rem;
+}
+
+.pillar-card ul {
+  margin: 0;
+  padding-left: 18px;
+  display: grid;
+  gap: 6px;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--muted);
+}
+
+.safety-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 12px;
+  gap: 14px;
 }
 
-.sense-list li,
-.action-list li {
-  border-left: 3px solid var(--accent);
-  border-radius: 8px;
-  background: rgba(255, 255, 255, 0.76);
-  padding: 16px 18px;
-}
-
-.action-grid {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) 320px;
-  gap: 42px;
-  align-items: start;
-}
-
-.action-list {
-  display: grid;
-  gap: 12px;
-}
-
-.action-list li {
+.safety-card {
+  border: 1px solid var(--line);
+  border-left: 3px solid #6a9c83;
+  border-radius: 10px;
   background: var(--green-soft);
-  border-left-color: #6a9c83;
-  font-weight: 700;
+  padding: 18px 20px;
+}
+
+.safety-card h3 {
+  margin: 0 0 6px;
+  font-size: 1.02rem;
+  color: var(--ink);
+}
+
+.safety-card p {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.75;
+  color: var(--ink);
 }
 
 .why-body {
@@ -373,20 +406,11 @@ h2 {
     padding: 54px 0;
   }
 
-  .flow-list,
-  .sense-list,
-  .action-grid,
+  .flow-steps,
+  .pillars-grid,
+  .safety-grid,
   .why-body {
     grid-template-columns: 1fr;
-  }
-
-  .flow-list li:not(:last-child)::after {
-    right: auto;
-    left: 50%;
-    top: auto;
-    bottom: -12px;
-    width: 1px;
-    height: 12px;
   }
 }
 
