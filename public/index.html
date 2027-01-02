@@ -22,17 +22,45 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebSite",
-      "@id": "https://shimarisu.dakeapp.com/#website",
-      "name": "しまりすくん",
-      "url": "https://shimarisu.dakeapp.com/",
-      "creator": {
-        "@type": "Person",
-        "@id": "https://yukihikokikuta.com/#person",
-        "name": "菊田 幸彦",
-        "alternateName": "Yukihiko Kikuta",
-        "url": "https://yukihikokikuta.com/"
-      }
+      "@graph": [
+        {
+          "@type": "WebSite",
+          "@id": "https://shimarisu.dakeapp.com/#website",
+          "name": "しまりすくん",
+          "url": "https://shimarisu.dakeapp.com/",
+          "creator": {
+            "@type": "Person",
+            "@id": "https://yukihikokikuta.com/#person",
+            "name": "菊田 幸彦",
+            "alternateName": "Yukihiko Kikuta",
+            "url": "https://yukihikokikuta.com/"
+          }
+        },
+        {
+          "@type": "SoftwareApplication",
+          "@id": "https://shimarisu.dakeapp.com/#software",
+          "name": "しまりすくん v2.0",
+          "operatingSystem": "Windows 11",
+          "applicationCategory": "BusinessApplication",
+          "softwareVersion": "2.0.0",
+          "description": "書類・ファイル整理、日付・工程・カレンダー、メール準備の3本柱・15以上の実務機能を1画面に統合した完全オフライン動作のWindows 11デスクトップアプリ。",
+          "url": "https://shimarisu.dakeapp.com/",
+          "offers": {
+            "@type": "Offer",
+            "price": "7980",
+            "priceCurrency": "JPY",
+            "availability": "https://schema.org/InStock",
+            "url": "https://store.dakeapp.com/product/?id=SHIMARISU_v2"
+          },
+          "creator": {
+            "@type": "Person",
+            "@id": "https://yukihikokikuta.com/#person",
+            "name": "菊田 幸彦",
+            "alternateName": "Yukihiko Kikuta",
+            "url": "https://yukihikokikuta.com/"
+          }
+        }
+      ]
     }
     </script>
   </head>
@@ -48,7 +76,7 @@
         <a href="/#practical-title">できること</a>
         <a href="/guide/">導入・FAQ</a>
         <a href="/about/">このサイトについて</a>
-        <a href="https://store.dakeapp.com/product/?id=SHIMARISU_v2" target="_blank" rel="noopener">Storeで購入</a>
+        <a href="https://store.dakeapp.com/product/?id=SHIMARISU_v2" target="_blank" rel="noopener" data-market-cta-id="shimarisu_v2_lp_header">Storeで購入</a>
       </nav>
     </header>
 
@@ -64,19 +92,20 @@
             <code>Alt + Shift + S</code> で、作業中の画面からいつでも瞬間呼び出しできます。
           </p>
           <div class="hero-actions" aria-label="主要リンク">
-            <a class="button primary" href="https://store.dakeapp.com/product/?id=SHIMARISU_v2" target="_blank" rel="noopener">DAKE Storeで購入する（7,980円・税込）</a>
+            <a class="button primary" href="https://store.dakeapp.com/product/?id=SHIMARISU_v2" target="_blank" rel="noopener" data-market-cta-id="shimarisu_v2_lp_hero">DAKE Storeで購入する（7,980円・税込）</a>
             <a class="button secondary" href="https://dakeapp.com/">DAKEを見る</a>
           </div>
           <p class="download-note">Windows 11 製品版インストーラー（<code>ShimarisuKun_Setup.exe</code> / 管理者権限不要 / 7,980円税込・買い切り）。DAKE Storeで決済完了後、案内ページからインストーラー（.exe）を即時ダウンロードできます。アンインストールはWindowsの「インストールされているアプリ」から可能です。</p>
         </div>
 
-        <div class="hero-media" aria-label="しまりすくんの画面">
-          <img class="hero-card" src="/assets/v2_thumbnail.jpg" alt="しまりすくん v2.0 オールインワン実務デスクトップ" width="1200" height="1200">
+        <div class="hero-media" aria-label="しまりすくんのキャラクターと作業イメージ">
+          <img class="hero-card" src="/assets/v2_thumbnail.jpg" alt="しまりすくん v2.0 イメージビジュアル（キャラクターとコンセプト）" width="1200" height="1200">
           <div class="mini-steps" aria-label="しまりすくんの流れ">
-            <img src="/assets/v2_idle.png" alt="しまりすくん v2.0 待機・ドロップ受付" width="512" height="512">
-            <img src="/assets/v2_thinking.png" alt="しまりすくん v2.0 書類確認・判断" width="512" height="512">
-            <img src="/assets/v2_happy.png" alt="しまりすくん v2.0 完了・次の一手" width="512" height="512">
+            <img src="/assets/v2_idle.png" alt="しまりすくん キャラクターイラスト（待機イメージ）" width="512" height="512">
+            <img src="/assets/v2_thinking.png" alt="しまりすくん キャラクターイラスト（確認・判断イメージ）" width="512" height="512">
+            <img src="/assets/v2_happy.png" alt="しまりすくん キャラクターイラスト（完了イメージ）" width="512" height="512">
           </div>
+          <p class="download-note" style="margin-top:8px;">※上記はイメージイラストです。実アプリの操作画面スクリーンショットはWindows 11実機検証後に順次掲載します。</p>
         </div>
       </section>
 
@@ -159,7 +188,27 @@
             </article>
           </div>
           <div class="hero-actions" aria-label="v2.0購入リンク">
-            <a class="button primary" href="https://store.dakeapp.com/product/?id=SHIMARISU_v2" target="_blank" rel="noopener">しまりすくん v2.0 を購入する（7,980円・税込）</a>
+            <a class="button primary" href="https://store.dakeapp.com/product/?id=SHIMARISU_v2" target="_blank" rel="noopener" data-market-cta-id="shimarisu_v2_lp_features">しまりすくん v2.0 を購入する（7,980円・税込）</a>
+          </div>
+          <div class="pillars-grid" style="margin-top:24px;" aria-label="実務シーン別の使い方ガイド">
+            <article class="pillar-card">
+              <span class="pillar-tag">実務シーン 01</span>
+              <h3>契約前日のPDF・書類整理</h3>
+              <p>バラバラのPDF・画像を結合・圧縮・俯瞰リネームで整える実務手順。</p>
+              <p><a href="https://shimarisu-fudosan.com/work/contract-pdf-workflow/">実務ノートを読む →</a></p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-tag">実務シーン 02</span>
+              <h3>2か月予定をA4 1枚で共有</h3>
+              <p>月をまたぐ契約・引渡し・リフォーム予定を省インクPDFで一覧化。</p>
+              <p><a href="https://shimarisu-fudosan.com/work/two-month-a4-schedule/">実務ノートを読む →</a></p>
+            </article>
+            <article class="pillar-card">
+              <span class="pillar-tag">実務シーン 03</span>
+              <h3>メール誤送信・添付忘れ防止</h3>
+              <p>自動送信せず下書き作成までに留める、安心の確認手順。</p>
+              <p><a href="https://shimarisu-fudosan.com/work/email-misdelivery-prevention/">実務ノートを読む →</a></p>
+            </article>
           </div>
         </div>
       </section>
@@ -236,32 +285,43 @@
               </ul>
             </div>
           </div>
-          <p class="guide-more"><strong>購入前の要点：</strong>対応OSは Windows 11 です。購入後は DAKE Store の案内ページから <code>ShimarisuKun_Setup.exe</code> をダウンロードできます。デジタルコンテンツの性質上、決済完了後の返品・返金は原則対応していません。購入者本人または購入された法人・事業者内での業務利用に対応し、外部委託先・別法人への再配布・共有はできません。ダウンロードや起動でお困りの場合は、下のFAQにある公式サポート窓口へご連絡ください。</p>
+          <p class="guide-more"><strong>購入前の要点・動作環境：</strong>対応OSは <strong>Windows 11 専用</strong>（macOS・スマートフォン非対応）です。インストーラー（<code>ShimarisuKun_Setup.exe</code>）は約31MBで、作業用データ分の空き容量があれば動作します。メール準備機能は下書き作成までを行い、送信はご利用のメーラー上で人が確認して行います。購入後は DAKE Store の案内ページから即時ダウンロードでき、軽微な不具合修正等のアップデートを提供予定です。ダウンロード画面を閉じた場合や再ダウンロードが必要な場合は、決済時のお名前またはメールアドレスを添えて <a href="mailto:contact@peakheadz.com">contact@peakheadz.com</a> までご連絡ください。デジタルコンテンツの性質上、決済完了後の返品・返金は原則対応していません。購入者本人または購入された法人・事業者内での業務利用に対応し、外部委託先・別法人への再配布・共有はできません。</p>
         </div>
       </section>
 
       <section class="section compare-section" aria-labelledby="compare-title">
         <div class="section-label">Compare</div>
         <div class="section-body">
-          <h2 id="compare-title">ラインナップ比較（しまりすくん v2.0 / DAKE 書類整理パック）</h2>
-          <div class="compare-grid">
+          <h2 id="compare-title">ラインナップ比較（無料版 / 書類整理パック / しまりすくん v2.0）</h2>
+          <p>まずは無料で試したい方、PDF整理だけ欲しい方、書類・日程・メールを1画面にまとめたい方で選べます。</p>
+          <div class="compare-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
             <div class="compare-card">
-              <h3>しまりすくん v2.0（7,980円・税込）</h3>
+              <h3>DakePDF結合 v1.1.1（無料）</h3>
               <ul>
-                <li><strong>向いている方：</strong>書類整理・日程カレンダー・メール準備まで1つに統合して使いたい方</li>
-                <li><strong>特徴：</strong>3本柱を内蔵、<code>Alt + Shift + S</code> 瞬間呼び出し、完全オフライン・AGPL/GPL不使用</li>
-                <li><strong>導入形式：</strong>Windows 11 製品版インストーラー（<code>ShimarisuKun_Setup.exe</code>・管理者権限不要）</li>
+                <li><strong>向いている方：</strong>まず複数のPDFを1つに結合する機能だけ試したい方</li>
+                <li><strong>収録内容：</strong>PDF結合の単体機能のみ（完全オフライン・インストール不要）</li>
+                <li><strong>リンク：</strong><a href="https://dakeapp.com/apps/pdf-merge/">無料版の詳細・ダウンロードを見る</a></li>
               </ul>
             </div>
             <div class="compare-card">
               <h3>DAKE 書類整理パック（2,980円・税込）</h3>
               <ul>
-                <li><strong>向いている方：</strong>PDF・書類整理の単体DAKEアプリ10本を自分で選んで使いたい方</li>
-                <li><strong>特徴：</strong>DAKEの書類整理系10本をまとめたパック（<a href="https://store.dakeapp.com/product/?id=DAKE_Pack_Document" target="_blank" rel="noopener">Storeで見る</a>）</li>
-                <li><strong>旧版について：</strong>旧版 v1.0（実務判断Pack）の新規販売は終了し、しまりすくん v2.0 へ一本化しました。</li>
+                <li><strong>向いている方：</strong>PDF・画像・フォルダ整理の単体DAKEアプリ10本だけを選びたい方</li>
+                <li><strong>収録内容：</strong>有料9本（6,440円相当）＋無料DakePDF結合の計10本ZIP（カレンダー・工程表・メール下書きは含まず）</li>
+                <li><strong>リンク：</strong><a href="https://store.dakeapp.com/product/?id=DAKE_Pack_Document" target="_blank" rel="noopener">Storeで収録内容を見る</a></li>
+              </ul>
+            </div>
+            <div class="compare-card">
+              <h3>しまりすくん v2.0（7,980円・税込）</h3>
+              <ul>
+                <li><strong>向いている方：</strong>書類整理・日程カレンダー・メール準備を1画面で完結させたい方</li>
+                <li><strong>収録内容：</strong>3本柱・15以上の実務機能を統合、<code>Alt + Shift + S</code> 瞬間呼び出し、完全オフライン・AGPL/GPL不使用</li>
+                <li><strong>差額5,000円で増えること：</strong>2か月連続カレンダー＆A4省インクPDF、工程カレンダーA4・リフォーム進捗A4・マンション工程表A3・築年数目安、連絡先抽出・宛先整形・添付付き下書き作成（自動送信なし）を単一アプリに統合</li>
+                <li><strong>導入形式：</strong>Windows 11 製品版インストーラー（<code>ShimarisuKun_Setup.exe</code>・管理者権限不要）</li>
               </ul>
             </div>
           </div>
+          <p class="guide-more">旧版 v1.0（実務判断Pack）の新規販売は終了し、しまりすくん v2.0 へ一本化しました。<a class="button primary" href="https://store.dakeapp.com/product/?id=SHIMARISU_v2" target="_blank" rel="noopener" data-market-cta-id="shimarisu_v2_lp_compare" style="margin-left:8px;">しまりすくん v2.0 をStoreで見る</a></p>
         </div>
       </section>
 
