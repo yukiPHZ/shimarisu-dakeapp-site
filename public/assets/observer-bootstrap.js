@@ -9,7 +9,7 @@
 
   if (!runtime || !observer || !profile) return;
   if (profile.transport_policy !== "no_send") {
-    window.MarketObserverConsent?.mount({ locale: "ja", privacyUrl: "https://dakeapp.com/policy/" });
+    window.MarketObserverConsent?.mount({ locale: "ja", privacyUrl: "https://peakheadz.com/privacy/" });
   }
   observer.init({
     projectId,
