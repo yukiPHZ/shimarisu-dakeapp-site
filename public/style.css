@@ -563,3 +563,55 @@ h2 {
   padding-top: 22px;
   border-top: 1px solid var(--line);
 }
+
+/* Real UI Screenshots Gallery */
+.screens-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-top: 22px;
+}
+
+.screen-card {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.92);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.screen-card a {
+  display: block;
+  border-bottom: 1px solid var(--line);
+  background: #f8fafc;
+}
+
+.screen-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.screen-card figcaption {
+  padding: 12px 14px 14px;
+  font-size: 0.88rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+
+.screen-card figcaption strong {
+  display: block;
+  margin-bottom: 4px;
+  color: var(--ink);
+  font-size: 0.92rem;
+}
+
+@media (max-width: 760px) {
+  .screens-grid {
+    grid-template-columns: 1fr;
+  }
+}

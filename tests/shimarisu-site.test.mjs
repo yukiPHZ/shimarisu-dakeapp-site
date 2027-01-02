@@ -17,6 +17,11 @@ test("index.html pricing, JSON-LD SoftwareApplication, compare links, work scene
   assert.match(html, /https:\/\/shimarisu-fudosan\.com\/work\/two-month-a4-schedule\//);
   assert.match(html, /https:\/\/shimarisu-fudosan\.com\/work\/email-misdelivery-prevention\//);
   assert.match(html, /data-market-cta-id="shimarisu_v2_lp_hero"/);
+  assert.doesNotMatch(html, /順次掲載します/);
+  for (const shot of ["ui-01-home.webp", "ui-02-docs.webp", "ui-03-calendar.webp", "ui-04-mail.webp"]) {
+    assert.ok(fs.existsSync(path.join(ROOT, "public/assets", shot)), `Missing screenshot asset ${shot}`);
+    assert.match(html, new RegExp(`/assets/${shot.replace(".", "\\.")}`));
+  }
 
   const ldMatch = html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
   assert.ok(ldMatch, "Missing JSON-LD block");
